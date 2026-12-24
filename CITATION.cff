@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, architecture documentation, or simulation suite, please cite it using the metadata below."
+type: software
+title: "subk-optical-ook-qpu-transduction-poc: Passive Sub-Kelvin Photonic-to-QPU Transduction (4–16 MHz OOK)"
+abstract: "An in-silica proof of concept for a 100% passive cold-stage photonic-to-electrical transduction and QPU signaling architecture (4–16 MHz OOK) linking 300 K optical fiber transport to a 10 mK superconducting QPU via NbTiN/NbN nanowire transducers, shielded NbTi CPW thermal firewalls, and vertical Indium micro-bump interconnects."
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: "abhishek1033@gmail.com"
+repository-code: "https://github.com/Abhishek1033ubuntu/subk-optical-ook-qpu-transduction-poc"
+url: "https://github.com/Abhishek1033ubuntu/subk-optical-ook-qpu-transduction-poc"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-24
+keywords:
+  - "cryogenics"
+  - "quantum-computing"
+  - "superconductivity"
+  - "photonics"
+  - "nbti"
+  - "snspd"
+  - "millikelvin"
+  - "qpu"
+  - "thermal-isolation"
+  - "on-off-keying"
+  - "in-silica-proof-of-concept"
