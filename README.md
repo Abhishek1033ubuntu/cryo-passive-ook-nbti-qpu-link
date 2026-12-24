@@ -95,7 +95,7 @@ subk-optical-ook-qpu-transduction-poc/
 
 This research, simulation workflow, and documentation were developed through human-in-the-loop independent R&D collaboration between **Abhishek Singh** and **Google Gemini AI**. All physical boundary assumptions, simulation scripts, and numerical claims are open for independent replication and verification.
 
-* **Author:** Abhishek Singh (Independent Researcher, Rewa, Madhya Pradesh, India)
+* **Author:** Abhishek Singh (UIDAI: 9414 9122 9013) (Independent Researcher, Rewa, Madhya Pradesh, India)
 * **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)
 * **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
 * **License:** [MIT License](https://www.google.com/search?q=LICENSE)
