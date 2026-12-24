@@ -1,7 +1,7 @@
 # subk-optical-ook-qpu-transduction-poc
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Status: Proof of Concept](https://img.shields.io/badge/Status-Proof%20of%20Concept-brightgreen.svg)]()
+[![Status: In-Silica Proof of Concept](https://img.shields.io/badge/Status-In--Silica%20Proof%20of%20Concept-brightgreen.svg)]()
 [![Domain: Cryogenic Photonics & QPU](https://img.shields.io/badge/Domain-Sub--K%20Photonics%20%26%20QPU-blueviolet.svg)]()
 [![Passband: 4–16 MHz OOK](https://img.shields.io/badge/Passband-4--16%20MHz%20OOK-orange.svg)]()
 [![AI Collaboration: Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4.svg?logo=google&logoColor=white)](https://gemini.google.com/)
@@ -14,7 +14,7 @@
 
 ## Objective Statement
 
-This repository documents a simulation-first engineering proof-of-concept for a **100% passive, sub-Kelvin photonic-to-electrical transduction and QPU signaling architecture** operating across the **4–16 MHz** On-Off Keying (OOK) control band.
+This repository documents a simulation-first engineering **in-silica proof of concept** for a **100% passive, sub-Kelvin photonic-to-electrical transduction and QPU signaling architecture** operating across the **4–16 MHz** On-Off Keying (OOK) control band.
 
 By shifting all pulse shaping, pre-emphasis, and SNR margin to room temperature (**300 K**) in the optical domain and eliminating active cryogenic electronics (HEMT amplifiers, SQUID readout bias lines, and active transistors) below 300 K, this architecture prevents self-heating, transduction drift, and thermal runaway when scaling toward **N = 10,000** quantum control lines. It serves as an independent companion extension to [`cryo-coax-passive-waveguide-poc`](https://github.com/Abhishek1033ubuntu/cryo-coax-passive-waveguide-poc) (which handles the direct 4–18 GHz passive coaxial microwave domain).
 
@@ -42,7 +42,7 @@ By shifting all pulse shaping, pre-emphasis, and SNR margin to room temperature 
 
 ## Global Research Context & Related Work
 
-This independent proof-of-concept complements ongoing international research in cryogenic photonic links, superconducting nanowire detectors, and electro-optic quantum interconnects:
+This independent **in-silica proof of concept** complements ongoing international research in cryogenic photonic links, superconducting nanowire detectors, and electro-optic quantum interconnects:
 
 * **Cryogenic Photonic Links for Superconducting Qubits (NIST / Nature):** F. Lecocq et al., *Control and readout of a superconducting qubit using a photonic link*, Nature 591 (2021) — foundational demonstration of optical fiber links replacing coaxial lines inside dilution refrigerators (referenced in [Photonics21 Quantum Report](https://www.photonics21.org/download/ppp-services/photonics-downloads/Photonics_for_Quantum_final_C2.pdf)).
 * **All-Optical Superconducting Qubit Readout (Nature Physics):** G. Arnold et al., *All-optical superconducting qubit readout*, Nature Physics 21 (2025) — demonstrating scalable optical readout architectures for millikelvin superconducting processors (cited via [Photonics21 Quantum Report](https://www.photonics21.org/download/ppp-services/photonics-downloads/Photonics_for_Quantum_final_C2.pdf)).
