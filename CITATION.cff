@@ -1,27 +1,35 @@
 cff-version: 1.2.0
-message: "If you use this software, architecture documentation, or simulation suite, please cite it using the metadata below."
+title: "subk-optical-ook-qpu-transduction-poc: Sub-Kelvin Full-Duplex Photonic-to-QPU Quantum Link"
+message: "If you use this repository, simulation scripts, or results in your research, please cite it using the metadata below."
 type: software
-title: "subk-optical-ook-qpu-transduction-poc: Passive Sub-Kelvin Photonic-to-QPU Transduction (4–16 MHz OOK)"
-abstract: "An in-silica proof of concept for a 100% passive cold-stage photonic-to-electrical transduction and QPU signaling architecture (4–16 MHz OOK) linking 300 K optical fiber transport to a 10 mK superconducting QPU via NbTiN/NbN nanowire transducers, shielded NbTi CPW thermal firewalls, and vertical Indium micro-bump interconnects."
 authors:
   - family-names: "Singh"
     given-names: "Abhishek"
     orcid: "https://orcid.org/0009-0004-6913-096X"
-    email: "abhishek1033@gmail.com"
-repository-code: "https://github.com/Abhishek1033ubuntu/subk-optical-ook-qpu-transduction-poc"
+version: 2.0.0
+date-released: 2026-12-25
+doi: "10.5281/zenodo.25601667"
 url: "https://github.com/Abhishek1033ubuntu/subk-optical-ook-qpu-transduction-poc"
+repository-code: "https://github.com/Abhishek1033ubuntu/subk-optical-ook-qpu-transduction-poc"
 license: MIT
-version: 1.0.0
-date-released: 2026-12-24
 keywords:
-  - "cryogenics"
-  - "quantum-computing"
-  - "superconductivity"
-  - "photonics"
-  - "nbti"
-  - "snspd"
-  - "millikelvin"
-  - "qpu"
-  - "thermal-isolation"
-  - "on-off-keying"
-  - "in-silica-proof-of-concept"
+  - quantum computing
+  - cryogenic photonics
+  - superconducting qubits
+  - sub-Kelvin
+  - full-duplex optical link
+  - nTron
+  - BTO-on-Si
+  - NbTi CPW
+  - WDM
+  - thermal firewall
+  - open-source simulation
+abstract: >-
+  Open-source in-silica proof of concept for a scalable 10,000-line full-duplex
+  sub-Kelvin photonic-to-QPU communication link. Combines an 8x WDM, 10% RZ-OOK
+  passive optical downlink (36.51 mW at 1 K) with a 3-stage active uplink cascade
+  (10 mK TWPA/KIPA -> 100 mK NbN nTron -> 1 K pulsed BTO-on-Si electro-optic gate,
+  10.00 mW at 1 K) for a combined 46.51 mW 1 K thermal load (~645x lower than a
+  30 W traditional HEMT baseline). Includes open-source 3D FVM electro-thermal
+  recovery verification (T^3 Kapitza spreading) and coupled NbTi CPW crosstalk
+  and airbridge verification exporting Touchstone (.s4p) S-parameters.
