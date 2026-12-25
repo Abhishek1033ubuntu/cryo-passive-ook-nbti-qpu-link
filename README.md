@@ -8,7 +8,7 @@
 [![AI Collaboration: Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4.svg?logo=google&logoColor=white)](https://gemini.google.com/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
 [![Sponsor](https://img.shields.io/badge/Sponsor-PayPal-00457C.svg?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)  
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25601667-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25601667)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25625692-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25625692)  
 
 ![Sub-Kelvin Full-Duplex Photonic Quantum Link (v2.0.0)](docs/assets/hero_subk_fullduplex_v2.png)
 
